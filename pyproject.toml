@@ -4,10 +4,12 @@ version = "0.1.0"
 description = "ComfyUI GPU acceleration"
 requires-python = ">=3.12"
 dependencies = [
+    "pip>=25.3",
     "pytorch-triton-rocm",
     "torch",
     "torchaudio",
     "torchvision",
+    "wheel>=0.45.1",
 ]
 
 [tool.uv.sources]
@@ -15,3 +17,6 @@ torch = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.4/torch-2.6
 torchvision = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.4/torchvision-0.21.0%2Brocm6.4.4.git4040d51f-cp312-cp312-linux_x86_64.whl" }
 pytorch-triton-rocm = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.4/pytorch_triton_rocm-3.2.0%2Brocm6.4.4.git20943800-cp312-cp312-linux_x86_64.whl" }
 torchaudio = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.4/torchaudio-2.6.0%2Brocm6.4.4.gitd8831425-cp312-cp312-linux_x86_64.whl" }
+
+[tool.uv]
+link-mode = "copy"
