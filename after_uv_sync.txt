@@ -1,0 +1,1 @@
+location=$(uv pip show torch | grep Location | awk -F ": " '{print $2}') ; cd ${location}/torch/lib/ ; rm libhsa-runtime64.so*
